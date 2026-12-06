@@ -58,7 +58,7 @@ richer team data.
   win, draw and away win chances, a verdict, and the reasons behind them.
 - The verdict comes with a 1/X/2 tip: `1` home win, `X` draw, `2` away win.
   A slight favourite gets `1X` or `X2`, and a match that is too close to
-  call gets `1X2`.
+  call gets `1X2` (see [also](http://stryktipset.kruskakli.se/)).
 - The prediction is an estimate based on the league table (points per game,
   goal difference), home advantage and recent form. Recent form is measured
   against the strength of each opponent: a loss to a top side counts less
